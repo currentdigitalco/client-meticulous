@@ -579,8 +579,12 @@ export const serviceDetails: ServiceDetail[] = [
       "We carry proper insurance and use commercial-grade equipment built for Vermont conditions",
     ],
     relatedServices: ["fall-cleanup", "property-maintenance"],
-    lastUpdated: "2026-11-23",
+    lastUpdated: "2026-11-30",
     relatedBlogs: [
+      {
+        slug: "snow-plow-eta-notification-vermont",
+        title: "Snow Plow ETA Notifications: How You'll Know It's Done",
+      },
       {
         slug: "how-much-does-snow-removal-cost-vermont",
         title: "How Much Does Snow Removal Cost? What Moves the Price in VT",
