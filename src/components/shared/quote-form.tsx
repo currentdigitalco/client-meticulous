@@ -11,6 +11,7 @@ import {
   heardFromEvent,
   heardFromLabel,
 } from "@/lib/heard-from";
+import { reportScreened, screenLead } from "@/lib/lead-screen";
 
 const SERVICE_OPTIONS = [
   { value: "grounds-maintenance", label: "Grounds maintenance" },
@@ -47,11 +48,20 @@ export function QuoteForm({
 
   async function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
-    setSubmitting(true);
     setError(null);
 
     const formEl = e.currentTarget;
     const payload = new FormData(formEl);
+    // Solicitation spam (lib/lead-screen.ts, generated): the sender sees the normal thank-you, the request goes to
+    // Current Digital instead of the business, and no generate_lead or heard_* event fires.
+    const fields = Object.fromEntries(payload.entries());
+    const screen = screenLead(fields);
+    if (screen.spam) {
+      void reportScreened(fields, screen);
+      setSubmitted(true);
+      return;
+    }
+    setSubmitting(true);
     const heardEvent = heardFromEvent(payload.get("heard_from"));
     const heardLabel = heardFromLabel(payload.get("heard_from"));
     if (heardLabel) payload.set("heard_from", heardLabel);

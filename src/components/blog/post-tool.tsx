@@ -11,6 +11,7 @@ import {
   heardFromEvent,
   heardFromLabel,
 } from "@/lib/heard-from";
+import { reportScreened, screenLead } from "@/lib/lead-screen";
 import { POST_TOOLS, type PostToolId, type ToolAnswers } from "@/lib/post-tools";
 
 // Data-driven step tool embedded in a blog post (configs: src/lib/post-tools.ts).
@@ -239,6 +240,15 @@ function ToolLeadForm({ toolId, postSlug, cta, resultSummary, answerLines }: Too
       return;
     }
 
+    // Solicitation spam (lib/lead-screen.ts, generated): the sender sees the normal thank-you, the request goes to
+    // Current Digital instead of the business, and no generate_lead or heard_* event fires.
+    const fields = Object.fromEntries(data.entries());
+    const screen = screenLead(fields);
+    if (screen.spam) {
+      void reportScreened(fields, screen);
+      setSubmitted(true);
+      return;
+    }
     setSubmitting(true);
     const heardEvent = heardFromEvent(data.get("heard_from"));
     const heardLabel = heardFromLabel(data.get("heard_from"));
