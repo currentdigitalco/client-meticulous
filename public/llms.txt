@@ -291,7 +291,7 @@ A: Three things that get harder or impossible once the ground locks up. Driveway
 Q: What is left to do on a Rutland County property in early November?
 A: Mostly the second pass and the last of the ground work. Maples, ash and birch are down by the third week of October, but red oaks hold their leaves deep into November, so a wooded lot under oaks gets a final cleanup after the stragglers fall rather than living with a leaf mat under the first snow. Any driveway stake, culvert marker or burlap screen still not in is now a race against frozen soil: the first hard freeze usually reaches the valley in the last week of October and the hill towns earlier, and a stake needs ground it can be driven into. Hose bibs and irrigation zones that were not blown out before the first night under 28 degrees should be checked for splits before the water goes back on in spring.
 
-Last updated: 2026-11-26. Business information, service area coverage, and pricing are current as of this date. 20 dedicated service-area pages live across Rutland County and Windsor County, Vermont. Late November is the switch from fall cleanup to snow season: leaves come off the lawns before they mat under the snow, and driveway edges, culverts and turnarounds get staked before the ground freezes hard.
+Last updated: 2026-12-03. Business information, service area coverage, and pricing are current as of this date. 20 dedicated service-area pages live across Rutland County and Windsor County, Vermont. Late November is the switch from fall cleanup to snow season: leaves come off the lawns before they mat under the snow, and driveway edges, culverts and turnarounds get staked before the ground freezes hard.
 
 ---
 
@@ -308,7 +308,11 @@ Meticulous does not send live ETA texts. Dispatch is automatic on a trigger dept
 
 <!-- BEGIN GENERATED BLOG ARCHIVE — regenerate with execution/regenerate_llms_blog_archive.py -->
 
-Complete archive of all 41 published blog posts, newest first. Every URL below is a live, indexable page.
+Complete archive of all 42 published blog posts, newest first. Every URL below is a live, indexable page.
+
+- **Snow Plow ETA Notifications: How You'll Know It's Done** (published 2026-11-30)
+  https://meticulous802.com/blog/snow-plow-eta-notification-vermont
+  Does the plow company text you an ETA? Not ours, and here is why. How you know your Vermont driveway was plowed: trigger depth, cleanup pass, photo proof.
 
 - **How Much Does Snow Removal Cost? What Moves the Price in VT** (published 2026-11-23)
   https://meticulous802.com/blog/how-much-does-snow-removal-cost-vermont
