@@ -114,6 +114,10 @@ export const serviceDetails: ServiceDetail[] = [
     lastUpdated: "2026-11-09",
     relatedBlogs: [
       {
+        slug: "leaf-removal-cost-december-vermont",
+        title: "Leaf Removal Cost in Vermont, and Is December Too Late?",
+      },
+      {
         slug: "final-mow-height-snow-mold-vermont",
         title: "The Last Mow Before Snow, and What It Actually Prevents",
       },
@@ -426,6 +430,10 @@ export const serviceDetails: ServiceDetail[] = [
     relatedServices: ["snow-ice-management", "grounds-maintenance"],
     lastUpdated: "2026-11-16",
     relatedBlogs: [
+      {
+        slug: "leaf-removal-cost-december-vermont",
+        title: "Leaf Removal Cost in Vermont, and Is December Too Late?",
+      },
       {
         slug: "buy-snowblower-or-hire-snow-removal-vermont",
         title: "Buy a Snowblower or Hire It Out? An Honest Rutland County Answer",

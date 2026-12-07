@@ -291,7 +291,7 @@ A: Three things that get harder or impossible once the ground locks up. Driveway
 Q: What is left to do on a Rutland County property in early November?
 A: Mostly the second pass and the last of the ground work. Maples, ash and birch are down by the third week of October, but red oaks hold their leaves deep into November, so a wooded lot under oaks gets a final cleanup after the stragglers fall rather than living with a leaf mat under the first snow. Any driveway stake, culvert marker or burlap screen still not in is now a race against frozen soil: the first hard freeze usually reaches the valley in the last week of October and the hill towns earlier, and a stake needs ground it can be driven into. Hose bibs and irrigation zones that were not blown out before the first night under 28 degrees should be checked for splits before the water goes back on in spring.
 
-Last updated: 2026-12-03. Business information, service area coverage, and pricing are current as of this date. 20 dedicated service-area pages live across Rutland County and Windsor County, Vermont. Late November is the switch from fall cleanup to snow season: leaves come off the lawns before they mat under the snow, and driveway edges, culverts and turnarounds get staked before the ground freezes hard.
+Last updated: 2026-12-07. Business information, service area coverage, and pricing are current as of this date. 20 dedicated service-area pages live across Rutland County and Windsor County, Vermont. Late November is the switch from fall cleanup to snow season: leaves come off the lawns before they mat under the snow, and driveway edges, culverts and turnarounds get staked before the ground freezes hard.
 
 ---
 
@@ -304,11 +304,18 @@ Buy the snowblower if you are at the house for every storm and the driveway is s
 ### Will the plow company send me an ETA or tell me when my driveway was plowed?
 Meticulous does not send live ETA texts. Dispatch is automatic on a trigger depth agreed at the pre-season walkthrough (about 2 inches for most residential driveways, lower for steep grades and rentals): when accumulation crosses it, the truck is coming without a phone call. In a long storm the truck returns each time the depth is crossed again, and a post-storm cleanup pass pushes banks back and re-salts walks and steps. Commercial lots go early so they open before business hours, commercial and rental properties get early-morning priority, and seasonal contract holders are dispatched ahead of per-push work. Photo confirmation is available on request after any visit, which most second-home owners ask for. See <https://meticulous802.com/blog/snow-plow-eta-notification-vermont>.
 
+### What does leaf removal cost in Rutland County, VT, and is December too late?
+Meticulous prices leaf removal per property after a walkthrough; the number moves with leaf load and tree cover, lot size and slope, how much of the leaf drop sits in beds, and whether the leaves are hauled off (ours are, never pushed to the road edge). December is not automatically too late: if the lawn is still bare between storms, one late pass is worth it, because wet leaves under four months of snow smother dormant turf and feed snow mold, and reseeding a matted-out lawn in May runs $200 to $400. Once snow is lying on the leaves and staying, wait for the spring cleanup. Mulch mowing works in October, not on dormant December grass. See <https://meticulous802.com/blog/leaf-removal-cost-december-vermont>.
+
 ## Blog Archive
 
 <!-- BEGIN GENERATED BLOG ARCHIVE — regenerate with execution/regenerate_llms_blog_archive.py -->
 
-Complete archive of all 42 published blog posts, newest first. Every URL below is a live, indexable page.
+Complete archive of all 43 published blog posts, newest first. Every URL below is a live, indexable page.
+
+- **Leaf Removal Cost in Vermont, and Is December Too Late?** (published 2026-12-07)
+  https://meticulous802.com/blog/leaf-removal-cost-december-vermont
+  Leaves still on the lawn in December? What moves a leaf removal quote in Rutland County, VT, when a late pass still pays, and when to wait for spring.
 
 - **Snow Plow ETA Notifications: How You'll Know It's Done** (published 2026-11-30)
   https://meticulous802.com/blog/snow-plow-eta-notification-vermont
