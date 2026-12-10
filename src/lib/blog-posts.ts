@@ -2948,7 +2948,7 @@ export const blogPosts: BlogPost[] = [
 <li>You want the option to easily replace individual pieces</li>
 </ul>
 
-<p>For patios and walkways, we install more bluestone than anything else. For driveways and areas with vehicle traffic, we go concrete pavers: specifically Unilock or Belgard products rated for vehicular use.</p>
+<p>For <a href="/services/hardscaping">patios and walkways</a>, we install more bluestone than anything else. For driveways and areas with vehicle traffic, we go concrete pavers: specifically Unilock or Belgard products rated for vehicular use.</p>
 
 <p>Either way, we build the same base. Six to eight inches of compacted 3/4-inch processed gravel, one inch of concrete sand for leveling, proper pitch away from the house at a quarter inch per foot minimum. Edge restraint on every job, no exceptions. That's what makes it last, whether you put $5 pavers or $15 bluestone on top.</p>
 
