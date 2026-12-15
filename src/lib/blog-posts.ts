@@ -2178,7 +2178,7 @@ export const blogPosts: BlogPost[] = [
     content: `
 <p>The phone calls start the second week of May. The frost is out of the ground in Rutland County, the snowpack has finally melted from the shaded north sides of the buildings, and second-home owners in Killington, Pittsfield, Mendon, Woodstock, Chittenden, and Ludlow are walking their properties for the first time since November. Most of what they see is fine. The lawn that runs along the driveway is not. Long brown gouges from the plow blade. Salt-burned edges where the deicer ran off. Bare strips where the snowbank sat against the turf all winter and smothered it. The lawn looks like it has been to war.</p>
 
-<p>The repair window is narrow. Vermont soil temperatures hit the 50-degree range that grass seed actually germinates at sometime between May 5 and May 20 in Rutland County, give or take a week for elevation. Push the planting too early and the seed sits in cold wet soil and rots. Push it too late and the seedlings hit the dry heat of July before their roots are deep enough, and the new lawn burns out. The honest planting window is roughly the second and third week of May for most Rutland County elevations. Memorial Day weekend is the deadline if the lawn has to look presentable for guests, and even that is tight on a heavily damaged lawn.</p>
+<p>The repair window is narrow. Vermont soil temperatures hit the 50-degree range that grass seed actually germinates at sometime between May 5 and May 20 in Rutland County, give or take a week for elevation. Push the planting too early and the seed sits in cold wet soil and rots. Push it too late and the seedlings hit the dry heat of July before their roots are deep enough, and the new lawn burns out. The planting window is roughly the second and third week of May for most Rutland County elevations. Memorial Day weekend is the deadline if the lawn has to look presentable for guests, and even that is tight on a heavily damaged lawn.</p>
 
 <p>This is the post we wish every Vermont second-home owner read in early May. The information applies whether you hire <a href="/services/grounds-maintenance">Meticulous</a> or another property manager. The point is to know what the lawn actually needs, when the work has to happen, and what the realistic timeline looks like for a presentable result.</p>
 
@@ -2209,7 +2209,7 @@ export const blogPosts: BlogPost[] = [
 <li><strong>High elevation, north-facing or heavy shade:</strong> sometimes not until June 1.</li>
 </ul>
 
-<p>The honest move is buying a $15 soil thermometer and checking the actual lawn before scattering any seed. Stick the probe four inches into the topsoil at 9 AM. If the reading is below 50 degrees, wait a week. If it is 50 to 55, prep the lawn but hold the seed. If it is 55 or above, plant immediately. We carry soil thermometers on the truck and check every property before we make the call.</p>
+<p>Buy a $15 soil thermometer and check the actual lawn before scattering any seed. Stick the probe four inches into the topsoil at 9 AM. If the reading is below 50 degrees, wait a week. If it is 50 to 55, prep the lawn but hold the seed. If it is 55 or above, plant immediately. We carry soil thermometers on the truck and check every property before we make the call.</p>
 
 <h2>Repair Process by Damage Type</h2>
 
@@ -2223,14 +2223,14 @@ export const blogPosts: BlogPost[] = [
 <li><strong>Apply starter fertilizer.</strong> A balanced starter (something like 18-24-12) at the bag rate. Phosphorus is the key nutrient for root establishment and is permitted under Vermont fertilizer law for new lawn installation.</li>
 <li><strong>Spread seed at the right rate.</strong> Sun mix at 6 to 8 pounds per 1,000 square feet for new seeding, 3 to 4 pounds per 1,000 square feet for overseeding. Half rate in two passes at 90-degree angles gives even coverage.</li>
 <li><strong>Light raking to incorporate.</strong> Seed needs soil contact but should not be buried more than 1/8 to 1/4 inch deep.</li>
-<li><strong>Roll the seedbed.</strong> A water-filled lawn roller presses the seed into firm contact with the soil. This step doubles germination rates.</li>
+<li><strong>Roll the seedbed.</strong> A water-filled lawn roller presses the seed into firm contact with the soil. Seed needs that contact to germinate.</li>
 <li><strong>Mulch with weed-free straw or salt-marsh hay.</strong> One to two bales per 1,000 square feet, just enough to break the soil up visually. The mulch holds moisture and shades the seed during germination.</li>
 <li><strong>Water gently, daily.</strong> Light watering twice a day for the first 10 days. The top half-inch of soil should never dry out. Heavy watering washes seed into low spots.</li>
 </ol>
 
 <p><strong>Snowbank smother damage.</strong> The diagnosis takes a week. Rake the matted grass vigorously to fluff it up and expose the soil. Water it. Wait seven days. If the crowns green up and new blades push through, the lawn is recovering and only needs an overseeding pass to fill in thin spots. If the crowns stay yellow and dead, the lawn has to be reseeded as if it were a plow gouge. The same eight-step process above, scaled to the smother footprint.</p>
 
-<p><strong>Salt burn.</strong> Salt-damaged soil needs to be flushed before any seed goes in. Saltwater in the root zone kills grass faster than freezing. The flush:</p>
+<p><strong>Salt burn.</strong> Salt-damaged soil needs to be flushed before any seed goes in. The flush:</p>
 
 <ol>
 <li><strong>Apply gypsum.</strong> Pelletized calcium sulfate at 40 to 50 pounds per 1,000 square feet. Gypsum displaces sodium ions from the soil and lets them flush out with water.</li>
@@ -2256,7 +2256,7 @@ export const blogPosts: BlogPost[] = [
 
 <p>We carry sun mix and shade mix on the truck during May and June so we are not relying on what the garden center has in stock. A good Vermont sun mix runs $80 to $130 for a 25-pound bag (covers 5,000 square feet new seed or 10,000 square feet overseed). Cheaper bags exist; they are cheap for a reason.</p>
 
-<p><strong>Slit-seeding versus broadcast seeding.</strong> For driveway-edge damage on most Rutland County lawns, hand-broadcast seeding works fine. For larger reseeding jobs (more than 500 square feet of damage), a slit-seeder is the better tool. A slit-seeder cuts shallow grooves in the soil and drops seed directly into the grooves, guaranteeing seed-to-soil contact and improving germination by 20 to 30 percent over broadcast seeding.</p>
+<p><strong>Slit-seeding versus broadcast seeding.</strong> For driveway-edge damage on most Rutland County lawns, hand-broadcast seeding works fine. For larger reseeding jobs (more than 500 square feet of damage), a slit-seeder is the better tool. A slit-seeder cuts shallow grooves in the soil and drops seed directly into the grooves, guaranteeing seed-to-soil contact and improving germination over broadcast seeding.</p>
 
 <p>We rent slit-seeders for any job over 1,000 square feet of repair. The rental is $90 to $130 per day in Rutland County, and the time saved plus the higher germination rate pays for it on anything beyond a single driveway gouge. On smaller jobs the broadcast-rake-roll process is fast enough that the slit-seeder is overkill.</p>
 
@@ -2266,7 +2266,7 @@ export const blogPosts: BlogPost[] = [
 
 <h2>The Realistic Memorial Day Timeline</h2>
 
-<p>Most Vermont second-home owners ask whether the lawn will look presentable by Memorial Day weekend. The honest math:</p>
+<p>Most Vermont second-home owners ask whether the lawn will look presentable by Memorial Day weekend. The math:</p>
 
 <p><strong>Seed planted by May 12:</strong> Germination by May 22, first mowing by June 1. Lawn looks thin but present by Memorial Day weekend. Acceptable for guests.</p>
 
@@ -2294,7 +2294,7 @@ export const blogPosts: BlogPost[] = [
 <p>The same damage shows up every May on properties that do not address the cause. The standard preventions:</p>
 
 <ul>
-<li><strong>Driveway markers along every plow edge.</strong> Fiberglass rods every 6 to 8 feet on both sides of the driveway. Cost is $40 to $80 for a residential driveway. Reduces plow gouges by 80 percent.</li>
+<li><strong>Driveway markers along every plow edge.</strong> Fiberglass rods every 6 to 8 feet on both sides of the driveway. Cost is $40 to $80 for a residential driveway. They show the plow operator where the edge is.</li>
 <li><strong>Plow contract that specifies edge protection.</strong> The contract language should require the operator to keep the blade at least 6 inches off the turf edge. Confirm the operator knows the property before the first storm. We covered the full winterization checklist in our <a href="/blog/preparing-property-for-winter">preparing your Vermont property for winter</a> post.</li>
 <li><strong>Salt alternative deicers along driveway edges.</strong> Calcium magnesium acetate (CMA) or sand instead of rock salt within 6 feet of the lawn. More expensive per bag, vastly cheaper than reseeding the edge every May.</li>
 <li><strong>Snowbank location planning.</strong> Tell the plow operator where to push the snow before the first storm of the season. Pushing the bank onto a gravel apron or a hardscape pad keeps it off the lawn.</li>
