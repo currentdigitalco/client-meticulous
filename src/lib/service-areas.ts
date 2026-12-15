@@ -24,7 +24,7 @@ export const serviceAreas: ServiceArea[] = [
     name: "Killington",
     region: "Rutland County, Vermont",
     seoTitle: "Property Care in Killington, VT | Meticulous LLC",
-    seoDescription: "Full-service property care in Killington, VT. Snow plowing, grounds maintenance, housekeeping, and rental turnovers for mountain homes and ski-season rentals. Call 802-342-8293.",
+    seoDescription: "Property care in Killington, VT: snow plowing, grounds maintenance, housekeeping and rental turnovers for mountain homes and ski rentals. Call 802-342-8293.",
     heroImage: "/images/bg-snow.jpeg",
     intro: [
       "Killington is a mountain town built around ski season, short-term rentals, and second-home ownership — which means property care here runs on a different calendar than the rest of Vermont.",
@@ -55,7 +55,7 @@ export const serviceAreas: ServiceArea[] = [
     name: "Rutland",
     region: "Rutland County, Vermont",
     seoTitle: "Property Care & Snow Plowing in Rutland, VT | Meticulous LLC",
-    seoDescription: "Commercial and residential property care in Rutland, VT. Snow plowing, grounds maintenance, hardscaping, and carpentry from a Vermont-registered contractor. Call 802-342-8293.",
+    seoDescription: "Commercial and residential property care in Rutland, VT: snow plowing, grounds maintenance, hardscaping and carpentry. Call 802-342-8293.",
     heroImage: "/images/bg-lawn.jpeg",
     intro: [
       "Rutland is the largest city in our service area and home base for Meticulous LLC. It's where we run our equipment yard, schedule our crews, and service the widest mix of commercial and residential properties.",
@@ -86,7 +86,7 @@ export const serviceAreas: ServiceArea[] = [
     name: "Woodstock",
     region: "Windsor County, Vermont",
     seoTitle: "Property Care & Landscaping in Woodstock, VT | Meticulous LLC",
-    seoDescription: "Hands-on property care for Woodstock, VT estates, second homes, and inns. Landscaping, grounds maintenance, hardscaping, and year-round property support. Call 802-342-8293.",
+    seoDescription: "Property care for Woodstock, VT estates, second homes and inns: landscaping, grounds maintenance and hardscaping, year-round. Call 802-342-8293.",
     heroImage: "/images/bg-landscaping.jpeg",
     intro: [
       "Woodstock properties tend to sit on larger parcels with mature landscaping, stone walls, and historic homes that need a more careful touch than a standard mow-and-go service can deliver.",
@@ -147,8 +147,8 @@ export const serviceAreas: ServiceArea[] = [
     slug: "pittsfield",
     name: "Pittsfield",
     region: "Rutland County, Vermont",
-    seoTitle: "Property Care & Snow Management in Pittsfield, VT | Meticulous LLC",
-    seoDescription: "Reliable property care in Pittsfield, VT. Snow plowing, grounds maintenance, and property support for rural homes and second homes along Route 100. Call 802-342-8293.",
+    seoTitle: "Property Care & Snow Management in Pittsfield, VT",
+    seoDescription: "Property care in Pittsfield, VT: snow plowing, grounds maintenance and support for rural and second homes along Route 100. Call 802-342-8293.",
     heroImage: "/images/bg-property-maintenance.jpeg",
     intro: [
       "Pittsfield is a small rural community north of Killington along Route 100. Properties here are spread out, driveways are long, and reliable winter service is a safety issue, not a convenience.",
@@ -210,7 +210,7 @@ export const serviceAreas: ServiceArea[] = [
     name: "Mendon",
     region: "Rutland County, Vermont",
     seoTitle: "Property Care in Mendon, VT | Meticulous LLC",
-    seoDescription: "Property care for Mendon, VT homes and short-term rentals along the Route 4 and Killington corridor. Snow, grounds, and full-service property support. Call 802-342-8293.",
+    seoDescription: "Property care for Mendon, VT homes and short-term rentals along Route 4 and the Killington corridor: snow, grounds and support. Call 802-342-8293.",
     heroImage: "/images/bg-lawn.jpeg",
     intro: [
       "Mendon sits between Rutland and Killington along Route 4, with a mix of year-round homes, second homes, and rental properties serving the Killington market.",
@@ -272,7 +272,7 @@ export const serviceAreas: ServiceArea[] = [
     name: "West Rutland",
     region: "Rutland County, Vermont",
     seoTitle: "Property Care in West Rutland, VT | Meticulous LLC",
-    seoDescription: "Reliable property care and snow plowing in West Rutland, VT. Grounds maintenance, property support, and full-scope services for homes and commercial properties. Call 802-342-8293.",
+    seoDescription: "Snow plowing, grounds maintenance and property support in West Rutland, VT for homes and commercial properties. Call 802-342-8293.",
     heroImage: "/images/bg-lawn.jpeg",
     intro: [
       "West Rutland is a working-class town just west of Rutland city, with a mix of residential neighborhoods, farms, and commercial properties along Route 4A.",
@@ -303,7 +303,7 @@ export const serviceAreas: ServiceArea[] = [
     name: "Brandon",
     region: "Rutland County, Vermont",
     seoTitle: "Property Care in Brandon, VT | Meticulous LLC",
-    seoDescription: "Property care and landscaping in Brandon, VT. Grounds maintenance, hardscaping, carpentry, and full-service property support from a registered Vermont contractor. Call 802-342-8293.",
+    seoDescription: "Landscaping and property care in Brandon, VT: grounds maintenance, hardscaping and carpentry from a registered Vermont contractor. Call 802-342-8293.",
     heroImage: "/images/bg-landscaping.jpeg",
     intro: [
       "Brandon is a picturesque town north of Rutland with a walkable downtown, historic homes, and a strong arts community that shows up in how residents present their properties.",
@@ -333,7 +333,7 @@ export const serviceAreas: ServiceArea[] = [
     slug: "castleton",
     name: "Castleton",
     region: "Rutland County, Vermont",
-    seoTitle: "Property Care & Lake Property Services in Castleton, VT | Meticulous LLC",
+    seoTitle: "Property Care & Lake Property Services in Castleton, VT",
     seoDescription: "Property care in Castleton, VT including lake Bomoseen homes. Grounds maintenance, snow plowing, seasonal openings, and rental support. Call 802-342-8293.",
     heroImage: "/images/bg-lawn.jpeg",
     intro: [
@@ -365,7 +365,7 @@ export const serviceAreas: ServiceArea[] = [
     name: "Wallingford",
     region: "Rutland County, Vermont",
     seoTitle: "Property Care in Wallingford, VT | Meticulous LLC",
-    seoDescription: "Reliable property care in Wallingford, VT. Grounds maintenance, snow plowing, carpentry, and full-scope property support along the Route 7 corridor. Call 802-342-8293.",
+    seoDescription: "Property care in Wallingford, VT: grounds maintenance, snow plowing and carpentry along the Route 7 corridor. Call 802-342-8293.",
     heroImage: "/images/bg-property-maintenance.jpeg",
     intro: [
       "Wallingford sits along Route 7 south of Rutland, with a small village core, rural properties on the surrounding roads, and access to the Green Mountain National Forest.",
@@ -427,7 +427,7 @@ export const serviceAreas: ServiceArea[] = [
     name: "Clarendon",
     region: "Rutland County, Vermont",
     seoTitle: "Property Care in Clarendon, VT | Meticulous LLC",
-    seoDescription: "Property care and winter service in Clarendon, VT. Grounds maintenance, snow plowing, and hands-on property support for rural and residential properties. Call 802-342-8293.",
+    seoDescription: "Property care in Clarendon, VT: grounds maintenance, snow plowing and winter service for rural and residential properties. Call 802-342-8293.",
     heroImage: "/images/bg-lawn.jpeg",
     intro: [
       "Clarendon sits just south of Rutland with a mix of residential neighborhoods, rural properties, and access to the Clarendon Gorge and Long Trail crossings.",
@@ -458,7 +458,7 @@ export const serviceAreas: ServiceArea[] = [
     name: "Shrewsbury",
     region: "Rutland County, Vermont",
     seoTitle: "Property Care in Shrewsbury, VT | Meticulous LLC",
-    seoDescription: "Property care for Shrewsbury, VT mountain homes and rural properties. Snow plowing, grounds care, and full-service property support in the Green Mountains. Call 802-342-8293.",
+    seoDescription: "Property care for Shrewsbury, VT mountain homes: snow plowing, grounds care and property support in the Green Mountains. Call 802-342-8293.",
     heroImage: "/images/bg-snow.jpeg",
     intro: [
       "Shrewsbury is a small mountain town east of Rutland, with properties spread across rural hillsides and the western edge of the Green Mountains.",
@@ -489,7 +489,7 @@ export const serviceAreas: ServiceArea[] = [
     name: "Tinmouth",
     region: "Rutland County, Vermont",
     seoTitle: "Property Care in Tinmouth, VT | Meticulous LLC",
-    seoDescription: "Rural property care in Tinmouth, VT. Grounds maintenance, winter service, and property support for homes and second homes in southern Rutland County. Call 802-342-8293.",
+    seoDescription: "Rural property care in Tinmouth, VT: grounds maintenance and winter service for homes and second homes. Call 802-342-8293.",
     heroImage: "/images/bg-property-maintenance.jpeg",
     intro: [
       "Tinmouth is a small rural town in southern Rutland County with a strong historic character, spread-out properties, and a community known for conservation and quiet country living.",
@@ -554,8 +554,8 @@ export const serviceAreas: ServiceArea[] = [
     slug: "fair-haven",
     name: "Fair Haven",
     region: "Rutland County, Vermont",
-    seoTitle: "Property Care & Grounds Maintenance in Fair Haven, VT | Meticulous LLC",
-    seoDescription: "Property care in Fair Haven, VT. Grounds maintenance, snow plowing, carpentry, and full-scope property support for homes and businesses along Route 4A. Call 802-342-8293.",
+    seoTitle: "Property Care & Grounds Maintenance in Fair Haven, VT",
+    seoDescription: "Property care in Fair Haven, VT: grounds maintenance, snow plowing and carpentry for homes and businesses along Route 4A. Call 802-342-8293.",
     heroImage: "/images/bg-lawn.jpeg",
     intro: [
       "Fair Haven sits on the western edge of Rutland County along Route 4A, with a compact village center, slate-industry history, and a mix of residential and small commercial properties.",
@@ -586,7 +586,7 @@ export const serviceAreas: ServiceArea[] = [
     name: "Mount Holly",
     region: "Rutland County, Vermont",
     seoTitle: "Property Care in Mount Holly, VT | Meticulous LLC",
-    seoDescription: "Property care and grounds maintenance in Mount Holly, VT. Year-round service for homes, second homes, and rural properties in the Okemo Mountain corridor. Call 802-342-8293.",
+    seoDescription: "Grounds maintenance and property care in Mount Holly, VT: year-round service in the Okemo Mountain corridor. Call 802-342-8293.",
     heroImage: "/images/bg-snow.jpeg",
     intro: [
       "Mount Holly is a rural Rutland County town tucked between Ludlow and the Green Mountains, with second homes, rural properties, and easy access to the Okemo Mountain and Route 103 corridor.",
@@ -617,7 +617,7 @@ export const serviceAreas: ServiceArea[] = [
     name: "Poultney",
     region: "Rutland County, Vermont",
     seoTitle: "Property Care in Poultney, VT | Meticulous LLC",
-    seoDescription: "Property care and grounds maintenance in Poultney, VT. Year-round service for homes and rural properties in the slate-belt corridor along Route 30. Call 802-342-8293.",
+    seoDescription: "Grounds maintenance and property care in Poultney, VT: year-round service in the slate-belt corridor along Route 30. Call 802-342-8293.",
     heroImage: "/images/bg-landscaping.jpeg",
     intro: [
       "Poultney sits in the slate-belt valley along Route 30 in western Rutland County, with a historic downtown, rural properties on the surrounding hill roads, and a mix of year-round residents and second-home owners.",

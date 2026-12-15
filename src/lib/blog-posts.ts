@@ -1737,7 +1737,7 @@ export const blogPosts: BlogPost[] = [
     image: "/images/blog-lawn-mowing-height-rutland-county-vermont-summer.jpeg",
     featured: false,
     metaDescription:
-      "Lawn mowing height for a Rutland County, Vermont summer: why three inches is the floor for Vermont cool-season turf, why scalping causes the brown August lawn, the one-third rule, sharp-blade rule, and the right mowing schedule for Killington, Rutland, Woodstock, Ludlow, Mendon, Chittenden, and Pittsfield properties.",
+      "Keep a Vermont lawn at three inches or higher in summer. Why scalping browns it by August, the one-third rule, and a mowing schedule for Rutland County.",
     content: `
 <p>Almost every brown, thinning, weed-filled Rutland County lawn we get called to look at in August has the same cause, and it is not what most owners think. It is not drought. It is not fungus. It is not a missed fertilizer. It is the mower setting. The blade was dropped too low at the first mow in June, the lawn was scalped weekly through July, and by the time the heat and humidity of August hit, the turf had no leaf surface left to feed itself, no root depth to draw from, and no shade on the soil to keep it cool. The result is the burnt, patchy lawn that gets blamed on the weather and is almost always the mower.</p>
 
@@ -1820,7 +1820,7 @@ export const blogPosts: BlogPost[] = [
     image: "/images/blog-lawn-irrigation-rutland-county-vermont.jpeg",
     featured: false,
     metaDescription:
-      "Lawn irrigation for a Rutland County, Vermont property: correct summer watering schedule for a short humid growing season, zone tuning, smart controllers, frost-line considerations, and the fall blow-out that prevents split pipes. Killington, Rutland, Woodstock, Ludlow, Mendon, Chittenden, Pittsfield.",
+      "When and how much to water a Rutland County lawn, how to tune the zones, and the fall blow-out that keeps Vermont irrigation pipes from splitting.",
     content: `
 <p>An irrigation system is one of the few things on a Vermont property that can waste your money in two directions at once. Run it wrong in July and you are paying to overwater a lawn that did not need it, feeding fungus in our humidity and shortening the life of the turf. Forget to winterize it correctly in October and the water left sitting in the lines freezes, expands, and splits the pipes, the valves, and the backflow preventer, turning a $200 blow-out you skipped into a $2,000 spring repair. We see both ends of this every season on Rutland County properties, and they almost always trace back to the same thing: a system designed and scheduled by someone who treats Vermont like anywhere else.</p>
 
@@ -1890,7 +1890,7 @@ export const blogPosts: BlogPost[] = [
     image: "/images/blog-stone-wall-building-repair-rutland-county-vermont.jpeg",
     featured: false,
     metaDescription:
-      "Stone wall building and repair on a Rutland County, Vermont property: dry-stack vs mortared cost, foundation depth below the frost line, batter, drainage, capstones, timeline, and what causes most new walls to fail by year five. Killington, Woodstock, Ludlow, Pittsfield, Chittenden, Mendon.",
+      "Dry-stack or mortared? What a stone wall costs in Rutland County, VT, how deep the base goes below the frost line, and why most new walls fail by year five.",
     content: `
 <p>The drive into Killington, Woodstock, Ludlow, or Brandon passes more dry-stack stone walls than just about any other piece of New England. A few of them are two hundred years old and still holding. Most of them are less than thirty years old and are already leaning, sagging, or bellying out. The two-hundred-year-old wall was built by a farmer who had to put his field stones somewhere and understood what frost does to anything sitting above grade in Vermont. The thirty-year-old wall was built by a landscape crew that priced the job in square feet and treated the wall as a decoration, not a structure. The difference is in the base, the batter, the drainage, and the cap. Get those four right and a stone wall in Rutland County outlives the owner. Get any one of them wrong and the wall is failing by year five.</p>
 
@@ -2016,7 +2016,7 @@ export const blogPosts: BlogPost[] = [
     image: "/images/blog-summer-grounds-maintenance-schedule-vermont.jpeg",
     featured: false,
     metaDescription:
-      "A week-by-week summer grounds maintenance schedule for Vermont second-home owners: mowing height, fertilization timing, hardscape work, pest pressure, and the calendar we run on Rutland County properties in Killington, Woodstock, Ludlow, Pittsfield, Chittenden, and Mendon.",
+      "A week-by-week summer grounds schedule for a Vermont second home: mowing height, fertilizer timing, hardscape work and pests, as we run it in Rutland County.",
     content: `
 <p>Vermont's real growing season runs roughly from the second week of June through the first frost in mid-September. That is fourteen weeks. Everything that has to happen on a Rutland County property to keep it looking the way the owner pictures it on Labor Day has to fit into that window, and most of it is timing-dependent. A property that looks this good in August has been on a calendar since the snow came off. A weekly mow and a wave does not get it there. Every August we get calls from out-of-state owners who arrive for their three-week stay and find a patchy lawn, perennial beds lost in weeds, gutters still holding pine straw from May, and a deck nobody has cleaned since fall. None of that is the property's fault. The schedule was not run.</p>
 
@@ -2109,7 +2109,7 @@ export const blogPosts: BlogPost[] = [
     image: "/images/blog-tick-mosquito-control-vermont-properties.jpeg",
     featured: false,
     metaDescription:
-      "A late-spring pest control plan for Vermont properties: tick management and Lyme prevention, black fly timing, and mosquito source reduction for Rutland County second-home owners in Killington, Woodstock, Mendon, and Chittenden.",
+      "A late-spring plan for ticks, black flies and mosquitoes on a Vermont property: when each one peaks and what to clear around a Rutland County second home.",
     content: `
 <p>There is a two-week stretch in late May when a Vermont property goes from snow-recovery mode to bug season with no warning. The frost is finally out, the lawn is greening up, the second-home owners are arriving for the season, and the woods come alive with the three pests that define a Rutland County summer: black flies at their absolute worst, the first mosquito hatch rising off every pool of standing water, and ticks questing in the tall grass along every tree line. It is the exact moment a property looks its best and becomes least usable. We get the calls every year from owners in Killington, Pittsfield, Mendon, Woodstock, Chittenden, and Ludlow who came up for Memorial Day weekend and could not sit on their own deck.</p>
 
@@ -2189,7 +2189,7 @@ export const blogPosts: BlogPost[] = [
     image: "/images/blog-lawn-reseeding-snowplow-damage-vermont-may.jpeg",
     featured: false,
     metaDescription:
-      "How to repair snowplow damage, reseed bare patches, and recover salt-burned turf on Vermont properties in May. Real seed mixes, soil temperature, slit-seeding, and the Memorial Day timeline for Rutland County second-home owners.",
+      "How to fix snowplow damage and salt-burned grass in a Vermont lawn: the right seed mix, the soil temperature to wait for, and timing for Memorial Day.",
     content: `
 <p>The phone calls start the second week of May. The frost is out of the ground in Rutland County, the snowpack has finally melted from the shaded north sides of the buildings, and second-home owners in Killington, Pittsfield, Mendon, Woodstock, Chittenden, and Ludlow are walking their properties for the first time since November. Most of what they see is fine. The lawn that runs along the driveway is not. Long brown gouges from the plow blade. Salt-burned edges where the deicer ran off. Bare strips where the snowbank sat against the turf all winter and smothered it. The lawn looks like it has been to war.</p>
 
@@ -2337,7 +2337,7 @@ export const blogPosts: BlogPost[] = [
     image: "/images/blog-frost-heave-walkways-patios.jpeg",
     featured: false,
     metaDescription:
-      "How to assess and repair frost-heaved bluestone, pavers, and concrete walkways and patios on Vermont properties. Diagnosis, full reset vs. lift-and-reset, and pricing realities for Rutland County hardscape repair.",
+      "Walkway or patio heaved by frost? How to tell a lift-and-reset from a full rebuild on bluestone, pavers and concrete, and what moves the price in Vermont.",
     content: `
 <p>The phone starts ringing in the first week of May. The frost is finally out of the ground in Rutland County, the snowpack is gone, the mud is drying down to a workable surface, and second-home owners in Killington, Pittsfield, Mendon, Woodstock, and Chittenden are walking their properties for the first time since November. What they see is rarely pretty. Bluestone walkway stones tipped two inches above their neighbors. Brick patio sections heaved into a wave. Paver edges sunk where the base failed. Concrete slabs cracked across the joint that did not exist last fall. Frost heave is the price of doing business on hardscape in Vermont, and the question is never whether it will happen but how badly it happened this winter and how much of it has to be redone before Memorial Day.</p>
 
@@ -2470,7 +2470,7 @@ export const blogPosts: BlogPost[] = [
     image: "/images/blog-choose-lawn-care.jpeg",
     featured: false,
     metaDescription:
-      "How to choose the right lawn care service in Vermont. What a full-service package should include, mowing frequency, DIY vs hire, and the questions to ask before signing a contract.",
+      "What a full-service lawn care package should include in Vermont, how often to mow, when to do it yourself, and what to ask before you sign a contract.",
     content: `
 <p>The decision to hire a lawn care company in Rutland County is rarely about whether you can mow your own yard. Most homeowners can. It is about whether you want to spend May through October on a mower, whether you have the time to keep a schedule through Vermont's compressed growing season, and whether the property you own deserves better treatment than what a teenager with a push mower will give it. Once you have decided to hire, the next problem is sorting out the dozen companies in the area, all of whom claim to do the same thing for similar money. They do not.</p>
 
@@ -3464,7 +3464,7 @@ export const blogPosts: BlogPost[] = [
     image: "/images/blog-opening-vermont-second-home-spring-checklist.jpeg",
     featured: false,
     metaDescription:
-      "The complete spring open-up checklist for Vermont second homes. Water systems, roof and exterior, septic, grounds, and pest signs in Rutland County, Killington, Woodstock, and Ludlow.",
+      "Opening a Vermont second home this spring? Check water, roof, septic, grounds and pests in this order. A checklist from our Rutland County crew.",
     content: `
 <p>The first weekend in May is when most Rutland County second-home owners arrive back at the property after the winter. They drive up from Boston, New York, Connecticut, or New Jersey, pull into the driveway, and within twenty minutes they have either found something they expected, something they did not, or both. The properties that get a real open-up routine handle the season fine. The ones that get unlocked, occupied, and trusted to "feel out the issues" almost always have at least one problem that has been quietly compounding since November.</p>
 

@@ -9,18 +9,15 @@ import type { ServiceDetail } from "./service-data";
 
 gsap.registerPlugin(ScrollTrigger);
 
-const towns = [
-  "Killington", "Rutland", "West Rutland", "Proctor", "Wallingford",
-  "Brandon", "Pittsford", "Mendon", "Chittenden", "Pittsfield",
-  "Florence", "Clarendon", "Tinmouth", "Shrewsbury",
-];
-
 export function ServiceDetailPage({
   service,
   allServices,
+  towns,
 }: {
   service: ServiceDetail;
   allServices: ServiceDetail[];
+  /** Every town we serve; `href` is that town's page for THIS service. */
+  towns: { name: string; href?: string }[];
 }) {
   const related = allServices.filter((s) =>
     service.relatedServices.includes(s.slug)
@@ -242,18 +239,24 @@ export function ServiceDetailPage({
             </h2>
           </div>
           <div className="mt-10 flex flex-wrap justify-center gap-2.5">
-            {towns.map((town) => (
-              <span
-                key={town}
-                className="inline-flex items-center gap-1.5 rounded-full bg-soil px-4 py-2 text-xs font-medium text-cream/80 ring-1 ring-white/10"
-              >
-                <MapPin
-                  className="h-3 w-3 text-forest-light"
-                  strokeWidth={2}
-                />
-                {town}
-              </span>
-            ))}
+            {towns.map((town) => {
+              const Tag = town.href ? "a" : "span";
+              return (
+                <Tag
+                  key={town.name}
+                  href={town.href}
+                  className={`inline-flex items-center gap-1.5 rounded-full bg-soil px-4 py-2 text-xs font-medium text-cream/80 ring-1 ring-white/10${
+                    town.href ? " min-h-[44px] transition-colors hover:text-cream hover:ring-white/30" : ""
+                  }`}
+                >
+                  <MapPin
+                    className="h-3 w-3 text-forest-light"
+                    strokeWidth={2}
+                  />
+                  {town.name}
+                </Tag>
+              );
+            })}
           </div>
         </div>
       </section>

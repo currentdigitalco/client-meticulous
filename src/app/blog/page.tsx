@@ -3,12 +3,12 @@ import { BlogPage } from "./blog-page";
 import { buildOpenGraph } from "@/lib/og";
 
 export const metadata: Metadata = {
-  title: "Blog | Meticulous Mowing & Property Management",
-  description: "Tips, insights, and project stories from Vermont's all-season property experts.",
+  title: "Vermont Lawn, Snow & Property Care Guides | Meticulous LLC",
+  description: "What lawn care, snow removal, fencing and hardscaping cost in Rutland County, VT, and when to book each one.",
   alternates: { canonical: "/blog" },
   openGraph: buildOpenGraph({
-    title: "Blog | Meticulous Mowing & Property Management",
-    description: "Tips, insights, and project stories from Vermont's all-season property experts.",
+    title: "Vermont Lawn, Snow & Property Care Guides | Meticulous LLC",
+    description: "What lawn care, snow removal, fencing and hardscaping cost in Rutland County, VT, and when to book each one.",
     path: "/blog",
   }),
 };
