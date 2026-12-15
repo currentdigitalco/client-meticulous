@@ -428,8 +428,12 @@ export const serviceDetails: ServiceDetail[] = [
       "Haul-away included — leaves leave the property, they don't get pushed to the road edge",
     ],
     relatedServices: ["snow-ice-management", "grounds-maintenance"],
-    lastUpdated: "2026-11-16",
+    lastUpdated: "2026-12-15",
     relatedBlogs: [
+      {
+        slug: "ice-dam-removal-cost-vermont",
+        title: "Ice Dam Removal Cost in Vermont: What Moves the Number",
+      },
       {
         slug: "leaf-removal-cost-december-vermont",
         title: "Leaf Removal Cost in Vermont, and Is December Too Late?",
@@ -587,8 +591,12 @@ export const serviceDetails: ServiceDetail[] = [
       "We carry proper insurance and use commercial-grade equipment built for Vermont conditions",
     ],
     relatedServices: ["fall-cleanup", "property-maintenance"],
-    lastUpdated: "2026-11-30",
+    lastUpdated: "2026-12-15",
     relatedBlogs: [
+      {
+        slug: "ice-dam-removal-cost-vermont",
+        title: "Ice Dam Removal Cost in Vermont: What Moves the Number",
+      },
       {
         slug: "snow-plow-eta-notification-vermont",
         title: "Snow Plow ETA Notifications: How You'll Know It's Done",
@@ -698,6 +706,11 @@ export const serviceDetails: ServiceDetail[] = [
         question: "Do you plow rental properties in Rutland County, VT, or is that the tenant's job?",
         answer:
           "The lease decides who owes the work, and a good one lists the surfaces each side clears: steps, walks, the parking spot. If it is silent, treat it as the owner's job and put that in writing. Shared walks and parking at a multi-unit building usually stay with the owner, and a long rural drive needs a plow whatever the lease says. We plow residential, rental and commercial properties on trigger-based automatic dispatch, so the drive gets cleared when the tenant is away or the owner is out of state. Liability questions belong with your attorney or insurance agent, not your plow contractor.",
+      },
+      {
+        question: "Do you do roof snow raking and ice dam removal in Rutland County, VT?",
+        answer:
+          "Yes. Alongside the plowing, we rake roof snow and remove ice dams. We don't publish a price for it, because the number depends on the roof: its pitch and height, how thick the ice has built up, how easy the eave is to reach, how quickly it needs doing and whether water is already coming inside. Raking the lower roof after the bigger storms keeps a dam from rebuilding, but a rake will not take off ice that is already frozen to the eave. When you call, tell us how high the roof is and whether there is water showing indoors.",
       },
     ],
   },
