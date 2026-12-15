@@ -2945,7 +2945,7 @@ export const blogPosts: BlogPost[] = [
 
 <h2>Which Does Meticulous Recommend?</h2>
 
-<p>Depends on the project. Here's our honest take:</p>
+<p>Depends on the project. Here's how we'd choose:</p>
 
 <p><strong>Choose bluestone if:</strong></p>
 <ul>
@@ -3274,7 +3274,7 @@ export const blogPosts: BlogPost[] = [
     content: `
 <h2>Do Fence Posts Need to Be Below Frost Line?</h2>
 
-<p data-speakable="true"><strong>Yes, fence posts need to be set below the frost line, and in Vermont that is deeper than most people think: the frost line sits at 48 inches in most of Rutland County and pushes to 54–60 inches at higher elevations like Killington, Mendon, and Shrewsbury. A post that stops short of it will heave.</strong> Here is what that looks like in practice.</p>
+<p data-speakable="true"><strong>Yes, fence posts need to be set below the frost line, and in Vermont that's deep: the frost line sits at 48 inches in most of Rutland County and pushes to 54–60 inches at higher elevations like Killington, Mendon, and Shrewsbury. A post that stops short of it will heave.</strong> Here is what that looks like in practice.</p>
 
 <p>Got a call in March from a homeowner in Killington whose fence looked like a row of crooked teeth. Every third post was tilted at a different angle. The fence was two years old. When we dug up the first post, the concrete footing was sitting at 24 inches. Twenty-four inches, in Killington. The frost line up there is a solid 48 inches, sometimes deeper. That fence never had a chance.</p>
 
