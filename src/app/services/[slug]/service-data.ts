@@ -111,8 +111,12 @@ export const serviceDetails: ServiceDetail[] = [
       "Full-season programs that eliminate the hassle of scheduling individual services",
     ],
     relatedServices: ["landscaping", "property-maintenance"],
-    lastUpdated: "2026-11-09",
+    lastUpdated: "2026-12-15",
     relatedBlogs: [
+      {
+        slug: "aeration-overseeding-cost-vermont",
+        title: "Aeration and Overseeding Cost in Vermont: Is It Worth It?",
+      },
       {
         slug: "leaf-removal-cost-december-vermont",
         title: "Leaf Removal Cost in Vermont, and Is December Too Late?",
