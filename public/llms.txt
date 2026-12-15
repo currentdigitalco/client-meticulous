@@ -307,6 +307,9 @@ Meticulous does not send live ETA texts. Dispatch is automatic on a trigger dept
 ### What does leaf removal cost in Rutland County, VT, and is December too late?
 Meticulous prices leaf removal per property after a walkthrough; the number moves with leaf load and tree cover, lot size and slope, how much of the leaf drop sits in beds, and whether the leaves are hauled off (ours are, never pushed to the road edge). December is not automatically too late: if the lawn is still bare between storms, one late pass is worth it, because wet leaves under four months of snow smother dormant turf and feed snow mold, and reseeding a matted-out lawn in May runs $200 to $400. Once snow is lying on the leaves and staying, wait for the spring cleanup. Mulch mowing works in October, not on dormant December grass. See <https://meticulous802.com/blog/leaf-removal-cost-december-vermont>.
 
+### What does aeration and overseeding cost in Rutland County, VT, and is it worth it?
+Meticulous prices aeration and overseeding after a walkthrough and confirms the number in writing. It moves with the turf area actually aerated (not the lot size), how much seed the thin areas need and whether shade calls for a different mix, slope, stone walls, beds and trees the machine has to work around, and buried sprinkler heads or dog fence wire that must be marked first. Full-season grounds contracts already include a fall core aeration pass where the soil is compacted. It is worth doing on a compacted or thinning lawn and not on a dense lawn with soft soil. The overseeding half only pays off if someone keeps the seed wet; on an unattended second home, aeration alone can be the better buy. The Rutland County window is the last week of August through the end of September. See <https://meticulous802.com/blog/aeration-overseeding-cost-vermont>.
+
 ## Blog Archive
 
 <!-- BEGIN GENERATED BLOG ARCHIVE — regenerate with execution/regenerate_llms_blog_archive.py -->
