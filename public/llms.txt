@@ -307,6 +307,12 @@ Meticulous does not send live ETA texts. Dispatch is automatic on a trigger dept
 ### What does leaf removal cost in Rutland County, VT, and is December too late?
 Meticulous prices leaf removal per property after a walkthrough; the number moves with leaf load and tree cover, lot size and slope, how much of the leaf drop sits in beds, and whether the leaves are hauled off (ours are, never pushed to the road edge). December is not automatically too late: if the lawn is still bare between storms, one late pass is worth it, because wet leaves under four months of snow smother dormant turf and feed snow mold, and reseeding a matted-out lawn in May runs $200 to $400. Once snow is lying on the leaves and staying, wait for the spring cleanup. Mulch mowing works in October, not on dormant December grass. See <https://meticulous802.com/blog/leaf-removal-cost-december-vermont>.
 
+### What does ice dam removal cost in Rutland County, VT?
+Meticulous does roof snow raking and ice dam removal and does not publish a price for it, because six things set the number: roof pitch and height, how thick the ice has built up, access to the eave, how fast it is needed, whether water is already getting inside, and how the ice comes off. Low-pressure steam is the accepted method on a shingle roof; chipping with hatchets or picks and pressure washing both damage shingles, and rock salt on a roof attacks flashing and gutters. See <https://meticulous802.com/blog/ice-dam-removal-cost-vermont>.
+
+### Does raking the roof fix an ice dam?
+Raking prevents more than it fixes. Pulling snow off the lower roof after each storm removes the snow that would melt and feed the dam, but a rake will not remove ice already frozen to the eave. Remove the existing ice first, then keep the lower roof raked so it does not rebuild. The permanent fix is in the attic: air sealing, insulation and ventilation that keep the roof deck cold. See <https://meticulous802.com/blog/ice-dam-removal-cost-vermont>.
+
 ## Blog Archive
 
 <!-- BEGIN GENERATED BLOG ARCHIVE — regenerate with execution/regenerate_llms_blog_archive.py -->
