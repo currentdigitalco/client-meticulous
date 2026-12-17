@@ -291,7 +291,7 @@ A: Three things that get harder or impossible once the ground locks up. Driveway
 Q: What is left to do on a Rutland County property in early November?
 A: Mostly the second pass and the last of the ground work. Maples, ash and birch are down by the third week of October, but red oaks hold their leaves deep into November, so a wooded lot under oaks gets a final cleanup after the stragglers fall rather than living with a leaf mat under the first snow. Any driveway stake, culvert marker or burlap screen still not in is now a race against frozen soil: the first hard freeze usually reaches the valley in the last week of October and the hill towns earlier, and a stake needs ground it can be driven into. Hose bibs and irrigation zones that were not blown out before the first night under 28 degrees should be checked for splits before the water goes back on in spring.
 
-Last updated: 2026-12-07. Business information, service area coverage, and pricing are current as of this date. 20 dedicated service-area pages live across Rutland County and Windsor County, Vermont. Late November is the switch from fall cleanup to snow season: leaves come off the lawns before they mat under the snow, and driveway edges, culverts and turnarounds get staked before the ground freezes hard.
+Last updated: 2026-12-17. Business information, service area coverage, and pricing are current as of this date. 20 dedicated service-area pages live across Rutland County and Windsor County, Vermont. Late November is the switch from fall cleanup to snow season: leaves come off the lawns before they mat under the snow, and driveway edges, culverts and turnarounds get staked before the ground freezes hard.
 
 ---
 
@@ -317,7 +317,11 @@ Raking prevents more than it fixes. Pulling snow off the lower roof after each s
 
 <!-- BEGIN GENERATED BLOG ARCHIVE — regenerate with execution/regenerate_llms_blog_archive.py -->
 
-Complete archive of all 43 published blog posts, newest first. Every URL below is a live, indexable page.
+Complete archive of all 44 published blog posts, newest first. Every URL below is a live, indexable page.
+
+- **Ice Dam Removal Cost in Vermont: What Moves the Number** (published 2026-12-15)
+  https://meticulous802.com/blog/ice-dam-removal-cost-vermont
+  Ice dam removal cost in Rutland County, VT: the six things that move a quote, why steam beats chipping, and what makes a dam worse.
 
 - **Leaf Removal Cost in Vermont, and Is December Too Late?** (published 2026-12-07)
   https://meticulous802.com/blog/leaf-removal-cost-december-vermont
@@ -417,19 +421,19 @@ Complete archive of all 43 published blog posts, newest first. Every URL below i
 
 - **The Summer Grounds Maintenance Schedule for a Vermont Second Home** (published 2026-06-01)
   https://meticulous802.com/blog/summer-grounds-maintenance-schedule-vermont
-  A week-by-week summer grounds maintenance schedule for Vermont second-home owners: mowing height, fertilization timing, hardscape work, pest pressure, and the calendar we run on Rutland County properties in Killington, Woodstock, Ludlow, Pittsfield, Chittenden, and Mendon.
+  A week-by-week summer grounds schedule for a Vermont second home: mowing height, fertilizer timing, hardscape work and pests, as we run it in Rutland County.
 
 - **Stone Wall Building and Repair at a Rutland County Vermont Property: What It Actually Costs, How Long It Takes, and Why Most Walls Fail Within Five Years** (published 2026-06-01)
   https://meticulous802.com/blog/stone-wall-building-repair-rutland-county-vermont
-  Stone wall building and repair on a Rutland County, Vermont property: dry-stack vs mortared cost, foundation depth below the frost line, batter, drainage, capstones, timeline, and what causes most new walls to fail by year five. Killington, Woodstock, Ludlow, Pittsfield, Chittenden, Mendon.
+  Dry-stack or mortared? What a stone wall costs in Rutland County, VT, how deep the base goes below the frost line, and why most new walls fail by year five.
 
 - **Lawn Mowing Height for a Rutland County, Vermont Summer: Why Cutting Too Short Is the Single Biggest Cause of Brown Turf in August** (published 2026-06-01)
   https://meticulous802.com/blog/lawn-mowing-height-rutland-county-vermont-summer
-  Lawn mowing height for a Rutland County, Vermont summer: why three inches is the floor for Vermont cool-season turf, why scalping causes the brown August lawn, the one-third rule, sharp-blade rule, and the right mowing schedule for Killington, Rutland, Woodstock, Ludlow, Mendon, Chittenden, and Pittsfield properties.
+  Keep a Vermont lawn at three inches or higher in summer. Why scalping browns it by August, the one-third rule, and a mowing schedule for Rutland County.
 
 - **Lawn Irrigation in Rutland County, Vermont: Why a System Built for the Wrong Season Wastes Water All Summer and Splits Your Pipes by October** (published 2026-06-01)
   https://meticulous802.com/blog/lawn-irrigation-rutland-county-vermont
-  Lawn irrigation for a Rutland County, Vermont property: correct summer watering schedule for a short humid growing season, zone tuning, smart controllers, frost-line considerations, and the fall blow-out that prevents split pipes. Killington, Rutland, Woodstock, Ludlow, Mendon, Chittenden, Pittsfield.
+  When and how much to water a Rutland County lawn, how to tune the zones, and the fall blow-out that keeps Vermont irrigation pipes from splitting.
 
 - **Lawn Care Cost in Rutland County, Vermont: 2026 Pricing for Mow-Only, Full-Season, and Property Management** (published 2026-06-01)
   https://meticulous802.com/blog/lawn-care-cost-rutland-county-vermont
@@ -437,23 +441,23 @@ Complete archive of all 43 published blog posts, newest first. Every URL below i
 
 - **Ticks, Black Flies, and Mosquitoes on Vermont Properties: Your Late-Spring Pest Plan** (published 2026-05-01)
   https://meticulous802.com/blog/tick-mosquito-control-vermont-properties
-  A late-spring pest control plan for Vermont properties: tick management and Lyme prevention, black fly timing, and mosquito source reduction for Rutland County second-home owners in Killington, Woodstock, Mendon, and Chittenden.
+  A late-spring plan for ticks, black flies and mosquitoes on a Vermont property: when each one peaks and what to clear around a Rutland County second home.
 
 - **Opening Your Vermont Second Home in May: A Property Checklist for Out-of-State Owners** (published 2026-05-01)
   https://meticulous802.com/blog/opening-vermont-second-home-spring-checklist
-  The complete spring open-up checklist for Vermont second homes. Water systems, roof and exterior, septic, grounds, and pest signs in Rutland County, Killington, Woodstock, and Ludlow.
+  Opening a Vermont second home this spring? Check water, roof, septic, grounds and pests in this order. A checklist from our Rutland County crew.
 
 - **Lawn Reseeding and Snowplow Damage Repair on Vermont Properties: The Mid-May Window** (published 2026-05-01)
   https://meticulous802.com/blog/lawn-reseeding-snowplow-damage-vermont-may
-  How to repair snowplow damage, reseed bare patches, and recover salt-burned turf on Vermont properties in May. Real seed mixes, soil temperature, slit-seeding, and the Memorial Day timeline for Rutland County second-home owners.
+  How to fix snowplow damage and salt-burned grass in a Vermont lawn: the right seed mix, the soil temperature to wait for, and timing for Memorial Day.
 
 - **How to Choose a Lawn Care Service in Vermont (And Avoid the Wrong One)** (published 2026-05-01)
   https://meticulous802.com/blog/how-to-choose-lawn-care-service-vermont
-  How to choose the right lawn care service in Vermont. What a full-service package should include, mowing frequency, DIY vs hire, and the questions to ask before signing a contract.
+  What a full-service lawn care package should include in Vermont, how often to mow, when to do it yourself, and what to ask before you sign a contract.
 
 - **Frost Heave Repair on Vermont Walkways and Patios: What to Fix Before Memorial Day** (published 2026-05-01)
   https://meticulous802.com/blog/frost-heave-repair-walkways-patios-vermont
-  How to assess and repair frost-heaved bluestone, pavers, and concrete walkways and patios on Vermont properties. Diagnosis, full reset vs. lift-and-reset, and pricing realities for Rutland County hardscape repair.
+  Walkway or patio heaved by frost? How to tell a lift-and-reset from a full rebuild on bluestone, pavers and concrete, and what moves the price in Vermont.
 
 - **Spring Drainage Problems After Vermont Snowmelt** (published 2026-04-01)
   https://meticulous802.com/blog/spring-drainage-problems-vermont-snowmelt
