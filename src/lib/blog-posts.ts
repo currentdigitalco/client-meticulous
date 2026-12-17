@@ -2869,7 +2869,7 @@ export const blogPosts: BlogPost[] = [
       "We've torn out and repaired enough patios to know what holds up after five Vermont winters and what doesn't. Here's the honest comparison.",
     category: "Hardscape",
     date: "February 2026",
-    updated: "2026-11-19",
+    updated: "2026-12-17",
     readTime: "6 min read",
     image: "/images/blog-bluestone-pavers.jpeg",
     featured: false,
@@ -2884,6 +2884,10 @@ export const blogPosts: BlogPost[] = [
 <p>A few years back we got called out to a patio in Mendon that was three years old and already falling apart. Concrete pavers shifting, corners chipping, whole sections heaving up two inches above their neighbors. The homeowner said they'd paid good money for a "professional" install. Turned out the base was four inches of crushed stone on top of clay with no compaction and no edge restraint. The material didn't fail. The install failed.</p>
 
 <p>That's the first thing to understand about the bluestone vs. concrete debate: the material matters less than the base underneath it. But once you get the base right, and we'll talk about that, there are real differences between these two that matter in Vermont.</p>
+
+<h2>Bluestone vs Pavers for Patio?</h2>
+
+<p>For a patio, bluestone is the one we put down most, because it holds up through Vermont winters and asks for almost nothing afterward: sweep it, hose it, and leave the joints alone. Concrete pavers cost less to start, $13 to $23 per square foot installed in Rutland County against $19 to $34 for bluestone, and they need fresh polymeric sand every two to three years. Pick pavers when budget leads, when you want a color or pattern stone can't give you, or when cars will drive on it.</p>
 
 <h2>How Does the Vermont Freeze-Thaw Cycle Affect Pavers?</h2>
 
