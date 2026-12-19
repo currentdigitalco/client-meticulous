@@ -775,7 +775,7 @@ export const blogPosts: BlogPost[] = [
     // title carries the primary keyword ("why fall cleanup matters" + "lawn health").
     seoTitle: "Why Fall Cleanup Matters Most for Vermont Lawn Health",
     excerpt:
-      "Fall cleanup is the visit owners are most tempted to skip, and it is the one whose absence you do not see until April. In Rutland County the lawn sits under snow for roughly four months, and a wet leaf mat left beneath it smothers the grass and breeds snow mold while you cannot see it. The debris washes into the drainage and plugs it, so the spring melt backs up instead of running off. Skip one planned fall visit and you buy three reactive spring ones to undo it. Here is the cause-and-effect, laid out so it argues for itself.",
+      "Fall cleanup is the visit owners are most tempted to skip, and it is the one whose absence you do not see until April. In Rutland County the lawn sits under snow for roughly four months, and a wet leaf mat left beneath it smothers the grass and breeds snow mold while you cannot see it. The debris washes into the drainage and plugs it, so the spring melt backs up instead of running off. Skip one planned fall visit and you buy three reactive spring ones to undo it. Here is what happens to a lawn that goes into winter with the leaves still down.",
     category: "Fall & Winter Prep",
     date: "August 2026",
     updated: "2026-10-21",
@@ -791,7 +791,7 @@ export const blogPosts: BlogPost[] = [
 
 <p>Fall cleanup is the visit owners are most tempted to skip. The lawn is going dormant, the leaves feel cosmetic, and it is easy to tell yourself the snow will bury it all anyway. That last part is exactly the problem.</p>
 
-<p>We have managed Rutland County properties since 2009, year-round homes and second homes, and this is the visit we argue hardest for, because it is the one whose absence you do not see until April. Here is the cause-and-effect, laid out so it argues for itself.</p>
+<p>We have managed Rutland County properties since 2009, year-round homes and second homes, and this is the visit we argue hardest for, because it is the one whose absence you do not see until April. Here is what happens to a lawn that goes into winter with the leaves still down.</p>
 
 <h2>What Does a Wet Leaf Mat Do to Lawn Health Under Four Months of Snow?</h2>
 
@@ -828,7 +828,7 @@ export const blogPosts: BlogPost[] = [
 </tbody>
 </table>
 
-<p>The pattern is the same every line: one planned visit in October versus three or four reactive ones in May, on a spring schedule that is already the busiest stretch of our year. The math is not close.</p>
+<p>The pattern is the same every line: one planned visit in October versus three or four reactive ones in May, on a spring schedule that is already the busiest stretch of our year. One planned visit costs less than the spring recovery.</p>
 
 <h2>What Does Mulching Handle, and What Has to Leave the Property?</h2>
 
@@ -856,7 +856,7 @@ export const blogPosts: BlogPost[] = [
 <li><strong>The budget.</strong> One fall visit is a known, planned line. A spring rescue is several unplanned ones, landing all at once in the most expensive stretch of the year for outdoor labor.</li>
 </ol>
 
-<p>None of this is about fear, and none of it is guesswork. It is cause and effect, running from one October you can control to one April you would rather not inherit. That is why, on the properties we run year-round, fall cleanup and the <a href="/services/snow-ice-management">seasonal snow contract</a> get booked on the same call: one crew takes the place from the October leaves through the December plowing and opens it clean in April.</p>
+<p>On the properties we run year-round, fall cleanup and the <a href="/services/snow-ice-management">seasonal snow contract</a> get booked on the same call: one crew takes the place from the October leaves through the December plowing and opens it clean in April.</p>
 
 <h2>Vermont Fall Cleanup FAQs</h2>
 
@@ -874,7 +874,7 @@ export const blogPosts: BlogPost[] = [
 
 <h2>Book Your Fall Cleanup Before the Snow Locks It In</h2>
 
-<p>If you want spring to start as a fresh season instead of a repair job, the fall cleanup is the visit that decides it, and it has to happen before the snow settles. We will walk the property, look at the leaf load and where the water runs, and time the visit to your actual drop. If you want a <a href="/services/snow-ice-management">seasonal snow and ice contract</a> as well, it goes on the same call. Our <a href="/services/fall-cleanup">fall cleanup</a> crew covers valley lots around <a href="/service-areas/rutland">Rutland</a> and hill lots around <a href="/service-areas/killington">Killington</a>.</p>
+<p>The fall cleanup has to happen before the snow settles. We will walk the property, look at the leaf load and where the water runs, and time the visit to your actual drop. If you want a <a href="/services/snow-ice-management">seasonal snow and ice contract</a> as well, it goes on the same call. Our <a href="/services/fall-cleanup">fall cleanup</a> crew covers valley lots around <a href="/service-areas/rutland">Rutland</a> and hill lots around <a href="/service-areas/killington">Killington</a>.</p>
 
 <p>If you are working out the timing, our guide to <a href="/blog/when-to-schedule-fall-cleanup-vermont">what a fall cleanup includes and the week to book it</a> covers the two-week early-September window and everything the visit actually does before the snow. And before you sign a plow contract, read <a href="/blog/what-is-included-in-snow-removal-vermont">what a snow removal service actually clears</a>, because plenty of contracts bill walkways, de-icing and the town-plow berm as separate line items.</p>`,
   },
