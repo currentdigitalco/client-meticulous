@@ -329,6 +329,10 @@ export const serviceDetails: ServiceDetail[] = [
           "Stake Your Driveway Before the First Storm",
       },
       {
+        slug: "salt-or-sand-icy-driveway-vermont",
+        title: "Salt or Sand on an Icy Driveway? When Salt Stops Working",
+      },
+      {
         slug: "stop-crabgrass-vermont-lawn-summer",
         title: "How Do You Stop Crabgrass in a Vermont Lawn in Summer?",
       },
@@ -593,6 +597,10 @@ export const serviceDetails: ServiceDetail[] = [
     relatedServices: ["fall-cleanup", "property-maintenance"],
     lastUpdated: "2026-12-15",
     relatedBlogs: [
+      {
+        slug: "salt-or-sand-icy-driveway-vermont",
+        title: "Salt or Sand on an Icy Driveway? When Salt Stops Working",
+      },
       {
         slug: "ice-dam-removal-cost-vermont",
         title: "Ice Dam Removal Cost in Vermont: What Moves the Number",

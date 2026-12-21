@@ -313,6 +313,9 @@ Meticulous does roof snow raking and ice dam removal and does not publish a pric
 ### Does raking the roof fix an ice dam?
 Raking prevents more than it fixes. Pulling snow off the lower roof after each storm removes the snow that would melt and feed the dam, but a rake will not remove ice already frozen to the eave. Remove the existing ice first, then keep the lower roof raked so it does not rebuild. The permanent fix is in the attic: air sealing, insulation and ventilation that keep the roof deck cold. See <https://meticulous802.com/blog/ice-dam-removal-cost-vermont>.
 
+### Salt or sand on an icy driveway?
+Salt while the pavement is warmer than about 15°F; the pavement temperature decides it, not the air temperature, and pavement is often colder on clear, calm nights. Per the University of Minnesota winter salt guide, rock salt melts very slowly below about 15°F and not at all below -6°F, treated salt (rock salt with liquid calcium or magnesium chloride) keeps working colder, and sand never melts anything but gives traction at any temperature. Meticulous applies rock salt, treated salt or sand depending on conditions, on driving surfaces and walkways, and seasonal snow contracts include it. See <https://meticulous802.com/blog/salt-or-sand-icy-driveway-vermont>.
+
 ## Blog Archive
 
 <!-- BEGIN GENERATED BLOG ARCHIVE — regenerate with execution/regenerate_llms_blog_archive.py -->
