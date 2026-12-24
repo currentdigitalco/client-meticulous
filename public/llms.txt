@@ -291,7 +291,10 @@ A: Three things that get harder or impossible once the ground locks up. Driveway
 Q: What is left to do on a Rutland County property in early November?
 A: Mostly the second pass and the last of the ground work. Maples, ash and birch are down by the third week of October, but red oaks hold their leaves deep into November, so a wooded lot under oaks gets a final cleanup after the stragglers fall rather than living with a leaf mat under the first snow. Any driveway stake, culvert marker or burlap screen still not in is now a race against frozen soil: the first hard freeze usually reaches the valley in the last week of October and the hill towns earlier, and a stake needs ground it can be driven into. Hose bibs and irrigation zones that were not blown out before the first night under 28 degrees should be checked for splits before the water goes back on in spring.
 
-Last updated: 2026-12-17. Business information, service area coverage, and pricing are current as of this date. 20 dedicated service-area pages live across Rutland County and Windsor County, Vermont. Late November is the switch from fall cleanup to snow season: leaves come off the lawns before they mat under the snow, and driveway edges, culverts and turnarounds get staked before the ground freezes hard.
+Q: How are rental driveways handled through the late-December holiday weeks in Rutland County?
+A: Rental properties get early-morning priority on the snow route, so driveways and walks are open early in the day. Dispatch is automatic once a storm crosses the trigger depth set at the pre-season walkthrough, walkways and steps are hand-shoveled and finished with salt or sand, and a cleanup pass after the storm pushes the banks back so the turnaround stays usable. Housekeeping and turnover services can run on the same property, which keeps one team responsible for the whole changeover.
+
+Last updated: 2026-12-24. Business information, service area coverage, and pricing are current as of this date. 20 dedicated service-area pages live across Rutland County and Windsor County, Vermont. Late December is full snow season: plows dispatch automatically at each property's trigger depth, rental properties get early-morning priority, and a cleanup pass after each storm pushes the banks back and re-salts walks and steps.
 
 ---
 
@@ -320,7 +323,11 @@ Salt while the pavement is warmer than about 15°F; the pavement temperature dec
 
 <!-- BEGIN GENERATED BLOG ARCHIVE — regenerate with execution/regenerate_llms_blog_archive.py -->
 
-Complete archive of all 44 published blog posts, newest first. Every URL below is a live, indexable page.
+Complete archive of all 45 published blog posts, newest first. Every URL below is a live, indexable page.
+
+- **Salt or Sand on an Icy Driveway? When Salt Stops Working** (published 2026-12-21)
+  https://meticulous802.com/blog/salt-or-sand-icy-driveway-vermont
+  Salt or sand on an icy driveway: rock salt slows to a crawl below about 15°F pavement temperature. When we switch to treated salt or sand, and why.
 
 - **Ice Dam Removal Cost in Vermont: What Moves the Number** (published 2026-12-15)
   https://meticulous802.com/blog/ice-dam-removal-cost-vermont

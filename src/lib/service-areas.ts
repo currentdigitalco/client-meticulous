@@ -31,7 +31,7 @@ export const serviceAreas: ServiceArea[] = [
       "Meticulous LLC handles the full stack for Killington owners: plow contracts that actually show up at 4 AM before a powder day, hospitality-grade turnovers between bookings, and year-round grounds work for the off-season.",
       "Most of our Killington clients are remote owners. We operate as their eyes and hands on the ground, so the property is always guest-ready and the driveway is always cleared.",
     ],
-    localContext: "Killington has Vermont's largest ski resort, which drives the local rental market. Properties here see heavy winter traffic, extreme snow loads (routinely 200+ inches per season), and short turnover windows between guests. Mid-October runs the Killington calendar at full ski-season lead-up tempo: leaf drop on the Killington Road and access-road rentals is at peak this week, so fall-cleanup crews are on daily routes through the sugar-maple and birch canopy, and gutters are being cleared ahead of the next cold rain. Snow stakes are in on the long mountain driveways now that first frost has touched the higher elevations above the village, and the final-cut mow at 3.5 inches has moved through the Killington Road book. Plow contracts for the 2026-27 season are closed with route priority, trigger thresholds and sand-pile locations locked, and spreader and plow-truck tune-ups are through pre-flight so the first storm response starts clean.",
+    localContext: "Killington has Vermont's largest ski resort, which drives the local rental market. Properties here see heavy winter traffic, extreme snow loads (routinely 200+ inches per season), and short turnover windows between guests. Late December is the busiest stretch of the Killington winter: holiday-week rentals turn over back to back, so rental driveways and walks sit on the early-morning priority route, plows dispatch on their own once a storm reaches each property's trigger depth, and a cleanup pass after the storm pushes the banks back so turnarounds stay open for the next arrival.",
     priorityServices: ["snow-ice-management", "housekeeping", "rental-support", "grounds-maintenance"],
     landmarks: ["Killington Resort", "Pico Mountain", "Killington Peak Lodge", "Route 4 corridor", "Killington Road"],
     faqs: [
@@ -48,7 +48,7 @@ export const serviceAreas: ServiceArea[] = [
         answer: "Yes. We service the full Killington Road corridor, the access roads leading to the mountain, and outlying neighborhoods toward Pico, Mendon, and the Route 4 corridor.",
       },
     ],
-    lastUpdated: "2026-10-15",
+    lastUpdated: "2026-12-24",
   },
   {
     slug: "rutland",
@@ -62,7 +62,7 @@ export const serviceAreas: ServiceArea[] = [
       "City properties here need different care than the ski-town rentals up the mountain. We handle commercial plowing for storefronts and office parks, grounds maintenance for multi-family properties, and full-scope carpentry and hardscaping for single-family homeowners.",
       "Because we're local, we're not a sub-contractor bouncing between regions. Our crews know Rutland block by block and respond faster than the out-of-county companies trying to service from afar.",
     ],
-    localContext: "Rutland is Vermont's third-largest city with a dense mix of commercial properties, multi-family housing, and residential neighborhoods. Winter brings heavy snow off the Green Mountains, and mud season arrives hard in April as snowmelt saturates the clay-heavy soils on compact urban lots. The city's historic downtown has specific landscaping and sidewalk maintenance requirements that commercial property owners have to meet. Mid-October has the Rutland commercial calendar wrapping the growing season and loading winter: Route 7 storefronts and the medical-center campus are through their final mow at 3.5 inches, downtown sidewalk planters have the fall material in and the tulip and daffodil bulbs are being planted in the last planting window before the ground locks. Leaf-cleanup routes for the multi-family book and the city residential neighborhoods are at daily cadence through the sugar-maple drop that peaks this week. Commercial plow contracts for the 2026-27 winter are all signed with lots striped, marker stakes in on the parking-lot islands and access-road corners, and the salt and plow fleet is through pre-flight — first-storm response starts before business hours without a scramble.",
+    localContext: "Rutland is Vermont's third-largest city with a dense mix of commercial properties, multi-family housing, and residential neighborhoods. Winter brings heavy snow off the Green Mountains, and mud season arrives hard in April as snowmelt saturates the clay-heavy soils on compact urban lots. The city's historic downtown has specific landscaping and sidewalk maintenance requirements that commercial property owners have to meet. Late December puts the Rutland commercial book on full winter service: Route 7 storefront lots and the medical-center campus are cleared early in the morning before business hours, downtown sidewalks are hand-shoveled and finished with salt or sand, and crews come back after each storm for bank pushback and re-salting so lots keep their width as the season builds.",
     priorityServices: ["snow-ice-management", "grounds-maintenance", "property-maintenance", "hardscaping", "carpentry"],
     landmarks: ["Downtown Rutland", "Main Street", "Rutland Regional Medical Center", "Route 7 corridor", "Giorgetti Park"],
     faqs: [
@@ -79,7 +79,7 @@ export const serviceAreas: ServiceArea[] = [
         answer: "Yes. Meticulous LLC is a registered residential contractor and registered Property Management Firm in Vermont, properly licensed and insured for the full scope of services we offer.",
       },
     ],
-    lastUpdated: "2026-10-15",
+    lastUpdated: "2026-12-24",
   },
   {
     slug: "woodstock",
@@ -372,7 +372,7 @@ export const serviceAreas: ServiceArea[] = [
       "We service Wallingford homeowners and rural property owners with grounds care, winter service, and carpentry projects. The town's spread-out geography means routing matters — we build efficient schedules so clients aren't paying for dead travel time.",
       "Most of our Wallingford clients are year-round residents who want a local company that shows up reliably, rather than a regional service bouncing between jobs.",
     ],
-    localContext: "Wallingford has a compact village center along Route 7 and rural properties stretching into the hills to the east and west. The town is known for its connection to Elfin Lake and the Green Mountain National Forest. Properties range from village lots to large rural parcels, with the mix of year-round residents, retirees, and second-home owners typical of southern Rutland County. The week of October 8 has Wallingford mid-run on the fall calendar: village Route 7 lawns are getting their final finish cut of the year as cold nights halt growth, Elfin Lake road cleanup routes are in motion ahead of the leaf-drop peak, and the last perennial dividing and bulb planting is wrapping this week before the ground tightens. Snow stakes are in on the Green Mountain corridor driveways and seasonal plow contracts are locked with route order set.",
+    localContext: "Wallingford has a compact village center along Route 7 and rural properties stretching into the hills to the east and west. The town is known for its connection to Elfin Lake and the Green Mountain National Forest. Properties range from village lots to large rural parcels, with the mix of year-round residents, retirees, and second-home owners typical of southern Rutland County. Late December in Wallingford runs on trigger depths: village Route 7 lots and drives get plowed when a storm reaches the depth each owner set, the long hill-road parcels toward the Green Mountain National Forest get a post-storm pass to push the banks back, and walkways and steps are hand-shoveled and finished with salt or sand.",
     priorityServices: ["grounds-maintenance", "snow-ice-management", "carpentry", "property-maintenance"],
     landmarks: ["Route 7", "Elfin Lake", "Green Mountain National Forest", "Wallingford Village"],
     faqs: [
@@ -389,7 +389,7 @@ export const serviceAreas: ServiceArea[] = [
         answer: "Yes. Full-season contracts covering grounds maintenance and snow service are our most common arrangement — predictable cost, predictable service, no scheduling headaches.",
       },
     ],
-    lastUpdated: "2026-10-08",
+    lastUpdated: "2026-12-24",
   },
   {
     slug: "pittsford",
@@ -403,7 +403,7 @@ export const serviceAreas: ServiceArea[] = [
       "Property care here tends to emphasize practical over flashy — owners want reliable service, durable work, and fair pricing.",
       "We handle the full scope for Pittsford homeowners, farm operators, and rural property owners — grounds, winter service, property oversight, and carpentry projects as they come up.",
     ],
-    localContext: "Pittsford has a small village center along Route 7 with rural land stretching to both sides of the corridor. The town is agricultural with working farms, historic homes, and the Vermont Police Academy as a major local institution. Properties range from small village lots to multi-acre rural parcels, and snow loads are typical of central Rutland County. Mid-October has the Pittsford calendar in peak leaf-drop: sugar maples along Route 7 have turned and are shedding fast, so cleanup routes for the historic village and the rural Route 7A corridor are on daily cadence through the window, and the village lots have gone through their final-cut mow at 3.5 inches. Gutter clears are through on the older farmhouse book ahead of the next cold rain, and seasonal plow contracts for the 2026-27 winter are closed with route order set and markers staked on long rural driveways. First frost touched the agricultural fields this week, so working farms are closing cover-crop windows and the equipment fleet is through pre-flight for first-storm response.",
+    localContext: "Pittsford has a small village center along Route 7 with rural land stretching to both sides of the corridor. The town is agricultural with working farms, historic homes, and the Vermont Police Academy as a major local institution. Properties range from small village lots to multi-acre rural parcels, and snow loads are typical of central Rutland County. Late December on the Route 7 corridor means storm-by-storm service: village lots and historic homes are plowed and their walks hand-shoveled, multi-acre rural parcels are cleared at the trigger depth set on the pre-season walkthrough, and crews return after the storm for bank pushback and fresh salt or sand where ice forms.",
     priorityServices: ["grounds-maintenance", "snow-ice-management", "property-maintenance", "carpentry"],
     landmarks: ["Route 7", "Vermont Police Academy", "Pittsford Village", "Hubbardton River"],
     faqs: [
@@ -420,7 +420,7 @@ export const serviceAreas: ServiceArea[] = [
         answer: "Yes. Seasonal plow contracts with fixed pricing are standard for our Pittsford clients. You lock in the rate and priority, and we handle the dispatch automatically when conditions trigger.",
       },
     ],
-    lastUpdated: "2026-10-15",
+    lastUpdated: "2026-12-24",
   },
   {
     slug: "clarendon",
@@ -434,7 +434,7 @@ export const serviceAreas: ServiceArea[] = [
       "The town has a strong year-round residential base and is a natural service area for us — close to our equipment yard and easy to route.",
       "We handle the full scope: grounds, plowing, carpentry, property support, and hardscape work for Clarendon homeowners and rural property owners.",
     ],
-    localContext: "Clarendon has a mix of village-style neighborhoods in the south, rural properties stretching toward the Green Mountains, and the Clarendon Gorge as a notable natural feature. The Appalachian Trail crosses the town, and the proximity to Rutland makes it a common commuter community. Properties range from village lots to rural parcels with significant acreage. The week of October 8 has the fall-cleanup calendar mid-run across Clarendon: commuter neighborhoods are running their first leaf passes as the maples hit color, gorge-adjacent second homes are getting gutter clears before the next hard rain, and the summer hardscape queue is fully closed out so patios and walls finish curing before the first frost. Snow stakes are in on the longer rural driveways and seasonal plow contracts are locked with route order set — Route 7B commuter driveways get early-morning priority so they are clear before the workday.",
+    localContext: "Clarendon has a mix of village-style neighborhoods in the south, rural properties stretching toward the Green Mountains, and the Clarendon Gorge as a notable natural feature. The Appalachian Trail crosses the town, and the proximity to Rutland makes it a common commuter community. Properties range from village lots to rural parcels with significant acreage. Late December is commuter season on the Clarendon snow route: Route 7B driveways are plowed early so they are clear before the workday, rural driveways out toward the gorge go out on automatic dispatch once the storm meets their trigger depth, and a cleanup pass after each storm pushes the banks back and re-salts the steps.",
     priorityServices: ["grounds-maintenance", "snow-ice-management", "property-maintenance", "hardscaping", "carpentry"],
     landmarks: ["Clarendon Gorge", "Appalachian Trail", "Route 7B", "Clarendon River"],
     faqs: [
@@ -451,7 +451,7 @@ export const serviceAreas: ServiceArea[] = [
         answer: "Yes. Patios, walkways, and retaining walls in Clarendon are common projects. We build with proper base prep and materials suited to Vermont's freeze-thaw cycles.",
       },
     ],
-    lastUpdated: "2026-10-08",
+    lastUpdated: "2026-12-24",
   },
   {
     slug: "shrewsbury",
@@ -465,7 +465,7 @@ export const serviceAreas: ServiceArea[] = [
       "Properties here sit at elevation, which means bigger snow loads, longer winters, and road access that can get tricky in bad weather — exactly the conditions that separate serious property care companies from the ones that cut corners.",
       "We handle Shrewsbury properties with equipment and crews sized for the terrain, full-season contracts, and the kind of local knowledge you need when your driveway is half a mile long and snows 150 inches a year.",
     ],
-    localContext: "Shrewsbury is a rural town with properties on hillsides, along the edges of Green Mountain National Forest, and across a wide geography with multiple village settlements (Shrewsbury Center, Cuttingsville, Northam). Snow accumulation is among the heaviest in Rutland County, and elevation changes significantly across the town. Many properties are second homes or long-driveway rural homesites. Mid-October has Shrewsbury past first frost at elevation and firmly into pre-winter mode: hillside lawns are through their final cut of the season at 3.5 inches, the wooded Cuttingsville and Northam parcels are on daily fall-cleanup rotation through the sugar-maple and beech drop, and gutter clears are closed on the long-driveway book ahead of the next cold rain. Elevation second-home owners have their 2026-27 plow contracts signed with route priority set, and driveway access markers and stake-outs are in on the half-mile Green Mountain lanes so equipment has line-of-sight when the first storm rolls through — a Shrewsbury winter still runs 150-plus inches and access lanes disappear under the first two-foot dump.",
+    localContext: "Shrewsbury is a rural town with properties on hillsides, along the edges of Green Mountain National Forest, and across a wide geography with multiple village settlements (Shrewsbury Center, Cuttingsville, Northam). Snow accumulation is among the heaviest in Rutland County, and elevation changes significantly across the town. Many properties are second homes or long-driveway rural homesites. Late December at Shrewsbury's elevation is full plow season: the half-mile Green Mountain lanes around Cuttingsville and Northam are cleared on automatic dispatch at each owner's trigger depth, second homes stay open whether or not the owner is in town, and post-storm passes push the banks back so the lanes hold their width as the snow piles up.",
     priorityServices: ["snow-ice-management", "grounds-maintenance", "property-maintenance", "rental-support"],
     landmarks: ["Cuttingsville", "Shrewsbury Center", "Green Mountain National Forest", "Shrewsbury Peak"],
     faqs: [
@@ -482,7 +482,7 @@ export const serviceAreas: ServiceArea[] = [
         answer: "Yes. Property check-ins with photo documentation are a common service for our Shrewsbury clients, especially during winter when weather events can create issues that need quick response.",
       },
     ],
-    lastUpdated: "2026-10-15",
+    lastUpdated: "2026-12-24",
   },
   {
     slug: "tinmouth",
