@@ -319,6 +319,9 @@ Raking prevents more than it fixes. Pulling snow off the lower roof after each s
 ### Salt or sand on an icy driveway?
 Salt while the pavement is warmer than about 15°F; the pavement temperature decides it, not the air temperature, and pavement is often colder on clear, calm nights. Per the University of Minnesota winter salt guide, rock salt melts very slowly below about 15°F and not at all below -6°F, treated salt (rock salt with liquid calcium or magnesium chloride) keeps working colder, and sand never melts anything but gives traction at any temperature. Meticulous applies rock salt, treated salt or sand depending on conditions, on driving surfaces and walkways, and seasonal snow contracts include it. See <https://meticulous802.com/blog/salt-or-sand-icy-driveway-vermont>.
 
+### Can you still get residential snow plowing after the season starts?
+Usually, yes. Meticulous asks for seasonal contracts to be signed by early November for priority dispatch, and accepts late sign-ups based on route capacity: plow routes are built and filled before the season, so the question is whether the route serving the address still has room. Per-push, per-storm and seasonal arrangements are available; seasonal contracts are priced after a walk of the driveway, include hand-shoveled walkways and steps plus salt or sand, and use a trigger depth of about two inches for most residential driveways. See <https://meticulous802.com/blog/residential-snow-plowing-mid-winter-vermont>.
+
 ## Blog Archive
 
 <!-- BEGIN GENERATED BLOG ARCHIVE — regenerate with execution/regenerate_llms_blog_archive.py -->

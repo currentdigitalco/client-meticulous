@@ -443,6 +443,10 @@ export const serviceDetails: ServiceDetail[] = [
         title: "Leaf Removal Cost in Vermont, and Is December Too Late?",
       },
       {
+        slug: "residential-snow-plowing-mid-winter-vermont",
+        title: "Residential Snow Plowing Mid-Winter: Can You Still Sign Up?",
+      },
+      {
         slug: "buy-snowblower-or-hire-snow-removal-vermont",
         title: "Buy a Snowblower or Hire It Out? An Honest Rutland County Answer",
       },
@@ -597,6 +601,10 @@ export const serviceDetails: ServiceDetail[] = [
     relatedServices: ["fall-cleanup", "property-maintenance"],
     lastUpdated: "2026-12-15",
     relatedBlogs: [
+      {
+        slug: "residential-snow-plowing-mid-winter-vermont",
+        title: "Residential Snow Plowing Mid-Winter: Can You Still Sign Up?",
+      },
       {
         slug: "salt-or-sand-icy-driveway-vermont",
         title: "Salt or Sand on an Icy Driveway? When Salt Stops Working",
