@@ -1315,7 +1315,7 @@ export const blogPosts: BlogPost[] = [
 
 <p data-speakable="true"><strong>To stop crabgrass in a Vermont lawn in summer, skip the pre-emergent (that window closed back in May) and switch to a post-emergent like quinclorac on the young plants, then mow at 3 to 3.5 inches to shade the soil.</strong> Crabgrass germinates once soil temperature holds above 55°F, so by July it is a control job, not a prevention one.</p>
 
-<p>By the time most Rutland County homeowners notice crabgrass, it is already July. The lawn is speckled with flat, pale-green blades fanning out in the sunniest, most compacted strips (driveway edges, the hell strip by the road, the worn line where the dog runs), and the question is what to do about it right now. The honest answer is that the cheap, easy fix is months behind you, and the summer plan is a different set of moves.</p>
+<p>By the time most Rutland County homeowners notice crabgrass, it is already July. The lawn is speckled with flat, pale-green blades fanning out in the sunniest, most compacted strips (driveway edges, the hell strip by the road, the worn line where the dog runs), and the question is what to do about it right now. The cheap, easy fix is months behind you, and the summer plan is a different set of moves.</p>
 
 <p>Here is why the July timing changes the whole approach on a Vermont lawn, what actually kills crabgrass that is already up, the mowing and cultural habits that shade it out for good, and the point at which spot-spraying stops being worth your Saturday.</p>
 
@@ -1343,7 +1343,7 @@ export const blogPosts: BlogPost[] = [
 
 <p>Yes, and it is the single most underrated crabgrass control on a Vermont lawn, because it costs nothing and works on the mechanism the herbicide cannot touch. Crabgrass seed needs light and warm soil to germinate. A lawn mowed at 3 to 3.5 inches keeps a dense, tall canopy that shades the soil surface, keeps it cooler, and blocks the light the seed needs to sprout in the first place. A lawn scalped to 1.5 or 2 inches does the opposite: it opens the canopy, warms the soil, and rolls out the exact conditions crabgrass wants.</p>
 
-<p>This is why the lawns we manage that get scalped every week are the ones full of crabgrass by August, and the ones cut tall stay clean. Height is prevention that runs all summer for free. It pairs directly with the cut-height rules we lay out in our guide to <a href="/blog/lawn-mowing-height-rutland-county-vermont-summer">lawn mowing height for a Rutland County summer</a>, where 3 inches is the floor and 4 inches is better through the hottest weeks. Deep, infrequent watering helps too. It builds a thick, deep-rooted turf that out-competes crabgrass for space, where a daily shallow sprinkle keeps the surface warm and moist, which is exactly what the crabgrass seedlings want.</p>
+<p>This is why lawns that get scalped every week are full of crabgrass by August, and lawns cut tall stay clean. Height is prevention that runs all summer for free. It pairs directly with the cut-height rules we lay out in our guide to <a href="/blog/lawn-mowing-height-rutland-county-vermont-summer">lawn mowing height for a Rutland County summer</a>, where 3 inches is the floor and 4 inches is better through the hottest weeks. Deep, infrequent watering helps too. It builds a thick, deep-rooted turf that out-competes crabgrass for space, where a daily shallow sprinkle keeps the surface warm and moist, which is exactly what the crabgrass seedlings want.</p>
 
 <h2>What's the Right Timing for Crabgrass Control in Vermont?</h2>
 
@@ -1367,7 +1367,7 @@ export const blogPosts: BlogPost[] = [
 
 <h2>How Do You Keep Crabgrass From Coming Back Next Year?</h2>
 
-<p>You stop treating it as a weed problem and start treating it as a thin-lawn problem, because crabgrass only wins where the desirable turf is weak. A dense, tall, deep-rooted cool-season lawn simply does not give crabgrass the light and space it needs. The multi-season fix:</p>
+<p>Thicken the lawn, because crabgrass only wins where the desirable turf is weak. A dense, tall, deep-rooted cool-season lawn simply does not give crabgrass the light and space it needs. The multi-season fix:</p>
 
 <ol>
 <li><strong>Overseed to thicken the turf.</strong> The fall aeration window, late August through mid-September in Rutland County, is the best time of the year to seed cool-season grass. A thick stand going into next spring is the strongest crabgrass barrier there is.</li>
@@ -1383,7 +1383,7 @@ export const blogPosts: BlogPost[] = [
 
 <p>When the crabgrass has spread past a few patches into a real infestation, when the lawn is thin enough that spraying alone will just leave bare dirt, or when you own the property remotely and cannot time the spring pre-emergent or the summer follow-ups yourself. Crabgrass control is a timing game, and the timing is easy to miss on a second home where nobody is on site in late April to read the soil temperature or in July to catch the young plants before they seed.</p>
 
-<p>On the properties we manage across Rutland County, crabgrass is handled as part of the season, not as an emergency in August. The pre-emergent goes down on the soil-temperature window in spring, the mowing height stays tall all summer so most of the seed never germinates, the thin and compacted strips get aerated and overseeded in the fall, and the patches that still slip through get spot-treated while they are young. That is the difference between a lawn that fights crabgrass every year and one that quietly stops giving it a place to grow. It folds into the same seasonal cadence as the rest of our <a href="/services/grounds-maintenance">grounds maintenance</a> work and the full <a href="/blog/summer-grounds-maintenance-schedule-vermont">summer grounds maintenance schedule</a> we run on every property.</p>
+<p>On the properties we manage across Rutland County, crabgrass is handled as part of the season, not as an emergency in August. The pre-emergent goes down on the soil-temperature window in spring, the mowing height stays tall all summer so most of the seed never germinates, the thin and compacted strips get aerated and overseeded in the fall, and the patches that still slip through get spot-treated while they are young. It folds into the same seasonal cadence as the rest of our <a href="/services/grounds-maintenance">grounds maintenance</a> work and the full <a href="/blog/summer-grounds-maintenance-schedule-vermont">summer grounds maintenance schedule</a> we run on every property.</p>
 
 <h2>Vermont Crabgrass FAQs for Property Owners</h2>
 
