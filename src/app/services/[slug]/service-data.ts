@@ -111,7 +111,7 @@ export const serviceDetails: ServiceDetail[] = [
       "Full-season programs that eliminate the hassle of scheduling individual services",
     ],
     relatedServices: ["landscaping", "property-maintenance"],
-    lastUpdated: "2026-11-09",
+    lastUpdated: "2026-12-29",
     relatedBlogs: [
       {
         slug: "leaf-removal-cost-december-vermont",
@@ -128,10 +128,6 @@ export const serviceDetails: ServiceDetail[] = [
       {
         slug: "how-many-fall-cleanups-vermont",
         title: "How Many Fall Cleanups Do You Need in Rutland County?",
-      },
-      {
-        slug: "why-fall-cleanup-matters-vermont",
-        title: "Why Fall Cleanup Matters More Than Any Other Visit",
       },
       {
         slug: "stop-crabgrass-vermont-lawn-summer",
@@ -432,7 +428,7 @@ export const serviceDetails: ServiceDetail[] = [
       "Haul-away included — leaves leave the property, they don't get pushed to the road edge",
     ],
     relatedServices: ["snow-ice-management", "grounds-maintenance"],
-    lastUpdated: "2026-12-15",
+    lastUpdated: "2026-12-29",
     relatedBlogs: [
       {
         slug: "ice-dam-removal-cost-vermont",
@@ -480,10 +476,6 @@ export const serviceDetails: ServiceDetail[] = [
         slug: "how-often-should-my-driveway-be-plowed-vt",
         title:
           "What Actually Triggers a Plow Visit (and How Often to Expect One)",
-      },
-      {
-        slug: "why-fall-cleanup-matters-vermont",
-        title: "Why Fall Cleanup Matters More Than Any Other Visit",
       },
       {
         slug: "when-to-book-snow-removal-vermont",
@@ -599,7 +591,7 @@ export const serviceDetails: ServiceDetail[] = [
       "We carry proper insurance and use commercial-grade equipment built for Vermont conditions",
     ],
     relatedServices: ["fall-cleanup", "property-maintenance"],
-    lastUpdated: "2026-12-15",
+    lastUpdated: "2026-12-29",
     relatedBlogs: [
       {
         slug: "residential-snow-plowing-mid-winter-vermont",
@@ -662,10 +654,6 @@ export const serviceDetails: ServiceDetail[] = [
         slug: "how-often-should-my-driveway-be-plowed-vt",
         title:
           "What Actually Triggers a Plow Visit (and How Often to Expect One)",
-      },
-      {
-        slug: "why-fall-cleanup-matters-vermont",
-        title: "Why Fall Cleanup Matters More Than Any Other Visit",
       },
       {
         slug: "when-to-book-snow-removal-vermont",
