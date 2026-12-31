@@ -294,7 +294,7 @@ A: Mostly the second pass and the last of the ground work. Maples, ash and birch
 Q: How are rental driveways handled through the late-December holiday weeks in Rutland County?
 A: Rental properties get early-morning priority on the snow route, so driveways and walks are open early in the day. Dispatch is automatic once a storm crosses the trigger depth set at the pre-season walkthrough, walkways and steps are hand-shoveled and finished with salt or sand, and a cleanup pass after the storm pushes the banks back so the turnaround stays usable. Housekeeping and turnover services can run on the same property, which keeps one team responsible for the whole changeover.
 
-Last updated: 2026-12-24. Business information, service area coverage, and pricing are current as of this date. 20 dedicated service-area pages live across Rutland County and Windsor County, Vermont. Late December is full snow season: plows dispatch automatically at each property's trigger depth, rental properties get early-morning priority, and a cleanup pass after each storm pushes the banks back and re-salts walks and steps.
+Last updated: 2026-12-31. Business information, service area coverage, and pricing are current as of this date. 20 dedicated service-area pages live across Rutland County and Windsor County, Vermont. Late December is full snow season: plows dispatch automatically at each property's trigger depth, rental properties get early-morning priority, and a cleanup pass after each storm pushes the banks back and re-salts walks and steps.
 
 ---
 
@@ -327,6 +327,10 @@ Usually, yes. Meticulous asks for seasonal contracts to be signed by early Novem
 <!-- BEGIN GENERATED BLOG ARCHIVE — regenerate with execution/regenerate_llms_blog_archive.py -->
 
 Complete archive of all 45 published blog posts, newest first. Every URL below is a live, indexable page.
+
+- **Residential Snow Plowing Mid-Winter: Can You Still Sign Up?** (published 2026-12-28)
+  https://meticulous802.com/blog/residential-snow-plowing-mid-winter-vermont
+  Residential snow plowing after the season starts: whether a Vermont plow route still has room for you, what a late contract covers, and what to mark first.
 
 - **Salt or Sand on an Icy Driveway? When Salt Stops Working** (published 2026-12-21)
   https://meticulous802.com/blog/salt-or-sand-icy-driveway-vermont
